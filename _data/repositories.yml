@@ -1,0 +1,30 @@
+# Show the "GitHub users" card section by listing usernames here.
+# Currently disabled — the page renders only the GitHub Repositories list.
+# github_users:
+#   - j-hai
+
+repo_description_lines_max: 2
+
+github_repos:
+- j-hai/ebal
+- j-hai/ebal-stata
+- j-hai/Synth
+- j-hai/synth-stata
+- j-hai/KRLS
+- j-hai/krls-stata
+- xuyiqing/interflex
+- xuyiqing/sconjoint
+- astrezhnev/conjointsdt
+- apoorvalal/EBAL-in-CVXR
+- apoorvalal/synthlearners
+- lukesonnet/KRLS
+
+
+
+#  - alshedivat/al-folio
+#  - jekyll/jekyll
+#  - twbs/bootstrap
+#  - jquery/jquery
+#  - FortAwesome/Font-Awesome
+#  - mathjax/MathJax
+#  - jpswalsh/academicons
